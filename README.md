@@ -9,7 +9,7 @@
 |---|---|
 | [PISA 2025 Assessment and Analytical Framework](https://www.oecd.org/en/publications/pisa-2025-assessment-and-analytical-framework_86c36975-en.html) | Fundamentos conceituais e estrutura de avaliação do PISA 2025. |
 | [PISA Data Analysis Manual — SPSS (2nd Edition)](https://www.oecd.org/en/publications/pisa-data-analysis-manual-spss-second-edition_9789264056275-en.html) | Manual de referência para análise dos dados do PISA. |
-| [Resultados PISA 2025 - Volume 1](https://www.oecd.org/en/publications/pisa-data-analysis-manual-spss-second-edition_9789264056275-en.html) | Resultados 2025|
+| [Resultados PISA 2025 - Volume 1](https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en.html) | Resultados 2025|
 
 ### Bases de dados
 
