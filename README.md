@@ -17,7 +17,7 @@
   Disponibiliza os arquivos dos questionários dos estudantes (incluindo estimativas de desempenho e informações do questionário dos pais), das escolas e dos professores, além dos itens cognitivos e dos dados de tempo de preenchimento dos questionários. Como também a prévia do relatório técnico divulgado. 
 
 - **[Dataset completo — OCDE](https://survey.oecd.org/index.php?r=survey/index&sid=197663&lang=en)**  
-  Acesso à base de dados completa, contemplando os países participantes do PISA 2025.
+  Acesso à base de dados completa, contemplando todos os países participantes do PISA 2025.
 
 ---
 
