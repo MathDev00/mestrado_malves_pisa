@@ -21,7 +21,7 @@
 
 ---
 
-## 2. Apresentação com informações sobre os dateset do PISA 2025 (HAILab - PISA 2025.pdf)
+## 2. Apresentação com informações sobre os datesets do PISA 2025 (HAILab - PISA 2025.pdf)
 
 ## 3. Artigos científicos
 
